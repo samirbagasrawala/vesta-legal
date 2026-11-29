@@ -3,14 +3,14 @@ title: Privacy policy
 permalink: /privacy/
 ---
 
-# Vesta privacy policy
+# Kesaro privacy policy
 
-_Last updated: 29 October 2026_
+_Last updated: 29 November 2026. Kesaro was called Vesta until version 1.0.2; only the name changed._
 
-Vesta is a chat app for running a home: the family and the people who work in
+Kesaro is a chat app for running a home: the family and the people who work in
 the home (cook, driver, cleaners and others) share chats, a grocery list and
-tasks. This policy says what Vesta collects, why, who helps us run it, and how
-you delete it. Vesta is made and run by Samir Bagasrawala, an individual developer in
+tasks. This policy says what Kesaro collects, why, who helps us run it, and how
+you delete it. Kesaro is made and run by Samir Bagasrawala, an individual developer in
 Mumbai, India ("we"). Contact: vesta.app.help@gmail.com.
 
 ## What we collect
@@ -25,41 +25,41 @@ Mumbai, India ("we"). Contact: vesta.app.help@gmail.com.
   invite expires.
 - **What you send in your home's chats:** messages, voice notes, photos, files
   and links, and reactions.
-- **What Vesta makes from them:** the grocery list, tasks, recipes, reminders,
+- **What Kesaro makes from them:** the grocery list, tasks, recipes, reminders,
   and the "running out soon" estimates on the Insights tab.
 - **Places**, if you add them: your home's location and places the driver goes.
-  Vesta asks for your phone's location only while you are pinning a place.
-- **Travel details**, if you share a ticket or boarding pass, so Vesta can
+  Kesaro asks for your phone's location only while you are pinning a place.
+- **Travel details**, if you share a ticket or boarding pass, so Kesaro can
   plan the airport or station drop.
 - **Staff pay and attendance**, if the family uses them: the monthly pay and
   payments they record, days present or absent, and leave requests. Only the
   family and that staff member see them.
-- **Notification tokens**, so your phone can get Vesta notifications.
+- **Notification tokens**, so your phone can get Kesaro notifications.
 - **Feedback** you send from Settings → Send feedback, with your home's name,
   the app version and your phone type.
 - **Which tabs are used**: once a day per tab, counted per home and by family
   or staff, never what is on the screen.
 - **Crash reports**: what went wrong, the phone model and app version. No
   message text and no name or phone number.
-- **Vesta subscription purchases**: whether you have a subscription and until when. Apple or
+- **Kesaro subscription purchases**: whether you have a subscription and until when. Apple or
   Google takes the payment; we never see your card or UPI details. When a
   plan ends, the home locks but nothing is deleted.
 - **Delivery app sign-ins**, only if an owner connects a delivery app on the
   Order online screen. These stay on our server and are never shown in the app.
 
-Vesta asks before using your microphone (voice notes), camera and photos
+Kesaro asks before using your microphone (voice notes), camera and photos
 (sending pictures), location (only while pinning a place) and calendar (adding
 trips). Calendar entries stay on your phone.
 
-If you use **Siri** with Vesta, Apple turns what you say into text on its side
-first; Vesta then gets that text as a message from you, like anything you type.
+If you use **Siri** with Kesaro, Apple turns what you say into text on its side
+first; Kesaro then gets that text as a message from you, like anything you type.
 
 We do not collect contacts, we never show ads, and we do not sell or rent your
 information to anyone.
 
 ## Why we use it
 
-Only to run Vesta for your home: to sign you in, deliver messages, turn
+Only to run Kesaro for your home: to sign you in, deliver messages, turn
 messages and voice notes into list items and tasks, translate items and tasks
 into each person's language, send reminders and notifications, and plan trips.
 
@@ -73,7 +73,7 @@ anything about your home.
 - **People in your home** see the chats they are in. Staff see only their own
   chats, the list if their role allows it, and their own tasks. Only the family
   sees Insights.
-- **Services that help run Vesta**, each only for its part:
+- **Services that help run Kesaro**, each only for its part:
   - Supabase (database, file storage and sign-in; data stored in Mumbai, India)
   - Anthropic (Claude AI reads chat text to make list items, tasks and
     translations)
@@ -87,7 +87,7 @@ anything about your home.
     provider (sign-in codes by phone)
   - Expo, Apple and Google (delivering notifications)
   - Sentry (crash reports)
-  - RevenueCat (keeps track of Vesta subscriptions made through Apple and
+  - RevenueCat (keeps track of Kesaro subscriptions made through Apple and
     Google)
   - Delivery apps you choose to connect (Zepto, Swiggy Instamart), which get
     the items you send to their basket
@@ -111,7 +111,7 @@ photo and voice note they sent there.
 
 ## Deleting your account
 
-In Vesta: **Settings → Delete my account**. This deletes your sign-in, phone
+In Kesaro: **Settings → Delete my account**. This deletes your sign-in, phone
 number, name, language and notification settings straight away.
 
 - Messages you sent stay in your home's chats, shown as "Deleted account", so
@@ -131,7 +131,7 @@ Data Protection Board of India.
 
 ## Children
 
-Vesta accounts are for adults. Children may appear in a home's messages
+Kesaro accounts are for adults. Children may appear in a home's messages
 (for example, a school pickup task), but they do not get their own accounts.
 
 ## How we protect your chats
@@ -140,11 +140,11 @@ Vesta accounts are for adults. Children may appear in a home's messages
   encrypted on Supabase's servers in Mumbai.
 - Each home's data is walled off from every other home in the database, and
   staff see only what their role allows.
-- Vesta's AI (Claude, by Anthropic) reads a home's chat text only to keep its
+- Kesaro's AI (Claude, by Anthropic) reads a home's chat text only to keep its
   list and tasks. Anthropic does not use it to train its models.
 - We do not read your chats. We look at a home's data only if you ask us to
   (for example, to fix a problem you report) or if Indian law requires it.
-- Chats are not end-to-end encrypted: Vesta's AI has to read the text to turn
+- Chats are not end-to-end encrypted: Kesaro's AI has to read the text to turn
   it into your list and tasks. We say this plainly so you can decide what to
   write.
 
