@@ -1,10 +1,10 @@
 ---
-title: Vesta
+title: Kesaro
 ---
 
-# Vesta: Staff & Home Chat
+# Kesaro: Maid, Cook & Driver
 
-One chat for your family and the people who work in your home. Vesta turns
+One chat for your family and the people who work in your home. Kesaro turns
 messages and voice notes, in any Indian language, into the grocery list and
 tasks.
 

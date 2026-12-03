@@ -3,9 +3,11 @@ title: Support
 permalink: /support/
 ---
 
-# Vesta support
+# Kesaro support
 
-Vesta is a chat app for running a home: the family and the people who work in
+_Kesaro was called Vesta until version 1.0.2. Same app, new name._
+
+Kesaro is a chat app for running a home: the family and the people who work in
 the home share chats, a grocery list and tasks, in their own languages.
 
 ## Contact
@@ -25,7 +27,7 @@ tap Resend.
 **How do I add my cook, driver or cleaner?** Settings → Invite. They sign in
 with the number you entered and join your home straight away.
 
-**How do I pay for Vesta?** Settings → Vesta subscription. Payment goes through
+**How do I pay for Kesaro?** Settings → Kesaro subscription. Payment goes through
 Apple or Google. To cancel, use your phone's subscription settings (on iPhone:
 Settings → your name → Subscriptions; on Android: Play Store → Payments &
 subscriptions). When a plan ends, nothing is deleted.
